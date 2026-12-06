@@ -1,0 +1,2 @@
+{"problem":"Solve 3x + 5 = 20 for x.","solution":"Subtract 5 to get 3x = 15. Divide by 3 to get x = 5."}
+{"problem":"How many unordered pairs can be chosen from five distinct objects?","solution":"There are 5 times 4 ordered pairs. Each unordered pair is counted twice, so the answer is 10."}
